@@ -15,7 +15,7 @@ set(WINJECT_SDIO_PROXY_ROOT ${CMAKE_CURRENT_LIST_DIR}/..)
 
 FetchContent_Declare(winject_radio_esp32c6
     GIT_REPOSITORY https://github.com/winject-wireless/winject-radio-esp32c6.git
-    GIT_TAG 58a6a08d3c54909f92ee4aca05402e7c3d84448d
+    GIT_TAG 74d0aced49eeacb6cd90b1788a909b7e6e2c6229
 )
 FetchContent_GetProperties(winject_radio_esp32c6)
 if(NOT winject_radio_esp32c6_POPULATED)
